@@ -9,4 +9,5 @@ Um Konsistenz und Lesbarkeit zu fördern, orientieren wir uns am Style Guide fü
 * Macros in Großbuchstaben und mit Unterstrichen: ```#define MY_MACRO```
 
 ## projektspezifische Konventionen
-* Kommentare und Variablen auf Deutsch
+* Kommentare und Dokumentation auf Deutsch
+* Variablen und Klassen auf English
