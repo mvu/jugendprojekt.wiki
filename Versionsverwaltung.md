@@ -1,1 +1,1 @@
-' Versionsverwaltung mit git
+Offensichtlich verwenden wir git zur Versionsverwaltung. Um das Hauptprogramm **immer** lauffähig zu halten, werden alle Änderungen in eigenen branches getestet und erst nach erfolgreichem Test in die master branch integriert. [Hier](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches) ist der Umgang mit branches beschrieben.
