@@ -19,7 +19,7 @@ Zunächst doxygen installieren
 ```
 sudo apt install doxygen
 ```
-Dann in ```path_to_doc/doc``` wechseln und doxygen ausführen
+Dann in ```path/to/doc``` wechseln und doxygen ausführen
 ```
 doxygen
 ```
