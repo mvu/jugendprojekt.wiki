@@ -9,6 +9,9 @@
   ```//! Kommentar``` oder ```/// Kommentar```
 * doxygen erlaubt auch Kommtare nach der Funktion, wir platzieren die Kommentare aber konventionsgemäß vor der Funktion oder Klasse.
 
+## Doxygen in QtCreator
+QtCreator bietet eine sehr gute Integration von Doxygen: Die Autovervollständigung fügt nach ```/*!``` und RETURN ein Framework ein, in das die Infos nur noch eingetragen werden müssen.
+
 ## Verwendung
 Im root Verzeichnis des Projekts (```ControlPanel-3-0/```) ist der Ordner ```doc``` für die Dokumentation angelegt. Hierin befindet sich das ```Doxyfile``` in dem alle Konfigurationen festgelegt werden. Hier sollten keine Änderungen mehr notwendig sein.
 
@@ -16,7 +19,8 @@ Zunächst doxygen installieren
 ```
 sudo apt install doxygen
 ```
-Dann in das Verzeichnis wechseln und doxygen starten
+Dann in ```path_to_doc/doc``` wechseln und doxygen ausführen
 ```
-doxygen Doxyfile
+doxygen
 ```
+Anschließend kann die Datei ```index.html``` in ```/path/to/doc/html/index.html``` im Browser angesehen werden.
