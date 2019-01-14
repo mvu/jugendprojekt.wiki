@@ -10,4 +10,4 @@ Um Konsistenz und Lesbarkeit zu fördern, orientieren wir uns am Style Guide fü
 
 ## projektspezifische Konventionen
 * Kommentare und Dokumentation auf Deutsch
-* Variablen und Klassen auf English
+* Variablen und Klassen auf Englisch
