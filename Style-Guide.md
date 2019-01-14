@@ -1,5 +1,3 @@
-# Style Guide
-
 Um Konsistenz und Lesbarkeit zu fördern, orientieren wir uns am Style Guide für C++ von Google, da das Projekt fast vollständig in C++ programmiert ist. Inbesondere hinsichtlich der Benennung von Variablen, Funktionen und Klassen ist Einheitlichkeit wünschenswert. [Hier](https://google.github.io/styleguide/cppguide.html#Naming) kann der entsprechende Abschnitt eingesehen werden.
 
 ## aus dem Google Style Guide
