@@ -11,5 +11,5 @@ Um Konsistenz und Lesbarkeit zu fördern, orientieren wir uns am Style Guide fü
 ## projektspezifische Konventionen
 * Beschreibung der Funktionen in Klassendefinition
 * Kommentare und Dokumentation auf Deutsch
-* Klassenbezeichungen und Fensternamen auf Deutsch
+* Klassenbezeichungen und Fensternamen auf Deutsch außer es klingt richtig besch***** ;)
 * Variablen auf Englisch
