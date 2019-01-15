@@ -7,7 +7,9 @@
 * für **einzeilige** Kommentare **vor** der Funktion/Klasse:
 
   ```//! Kommentar``` oder ```/// Kommentar```
-* doxygen erlaubt auch Kommtare nach der Funktion, wir platzieren die Kommentare aber konventionsgemäß vor der Funktion oder Klasse.
+* Für Kommentare **nach** der Funktion ein ```<´``` an den Anfang anhängen, z.B.
+
+  ```/*!< Kommentar */``` oder ```//!> Kommentar```
 
 ## Doxygen in QtCreator
 QtCreator bietet eine sehr gute Integration von Doxygen: Die Autovervollständigung fügt nach ```/*!``` und RETURN ein Framework ein, in das die Infos nur noch eingetragen werden müssen.
