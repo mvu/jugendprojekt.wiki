@@ -7,7 +7,7 @@
 * für **einzeilige** Kommentare **vor** der Funktion/Klasse:
 
   ```//! Kommentar``` oder ```/// Kommentar```
-* Für Kommentare **nach** der Funktion ein ```<´``` an den Anfang anhängen, z.B.
+* Für Kommentare **nach** der Funktion ein ```<``` an den Anfang anhängen, z.B.
 
   ```/*!< Kommentar */``` oder ```//!> Kommentar```
 
