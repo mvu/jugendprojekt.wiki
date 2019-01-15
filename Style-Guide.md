@@ -13,3 +13,4 @@ Um Konsistenz und Lesbarkeit zu fördern, orientieren wir uns am Style Guide fü
 * Kommentare und Dokumentation auf Deutsch
 * Klassenbezeichungen und Fensternamen auf Deutsch außer es klingt richtig besch***** ;)
 * Variablen auf Englisch
+* in der GUI alle Elemente in der Form klasse_name benennen ```pushButton_audio``` oder ```label_time```
