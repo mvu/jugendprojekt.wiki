@@ -287,4 +287,5 @@ Now you are good to go, but be aware of the fact, that you have to sysnc the pi'
 Cross compiling qt for another Pi is now quite easy. You just need to put Qt on it and rock'n'roll:
 1. [Prepare Pi](#prepare-pi)
 2. [Upload Qt to the Pi](#upload-qt-to-the-pi)
+
 Add libraries as described above if neccassary.
