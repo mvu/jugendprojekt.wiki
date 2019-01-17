@@ -1,3 +1,5 @@
+# How to cross compile Qt 5.10 for Raspberry Pi
+
 Here are the shortcuts to the steps we're gonna take:
 + [Prepare Pi](#prepare-pi)
 + [Prepare PC](#prepare-pc)
@@ -282,7 +284,7 @@ INCLUDEPATH += /opt/qt5.10.1_rpi/sysroot/usr/local/include
 Now you are good to go, but be aware of the fact, that you have to sysnc the pi's sysroot with the version on your PC everytime the library is updated.
 
 ## Add another Pi
-Cross compiling qt for another Pi is now quite easy. You just need to redo 2 steps from above
+Cross compiling qt for another Pi is now quite easy. You just need to put Qt on it and rock'n'roll:
 1. [Prepare Pi](#prepare-pi)
 2. [Upload Qt to the Pi](#upload-qt-to-the-pi)
-and you're good to go! Add libraries as described above if neccassary.
+Add libraries as described above if neccassary.
