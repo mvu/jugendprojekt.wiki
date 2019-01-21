@@ -21,8 +21,8 @@ Zunächst doxygen installieren
 ```
 sudo apt install doxygen
 ```
-Dann in ```path/to/doc``` wechseln und doxygen ausführen
+Dann in ```path/to/ControlPanel-3-0/doc``` wechseln und doxygen ausführen
 ```
 doxygen
 ```
-Anschließend kann die Datei ```index.html``` in ```/path/to/doc/html/index.html``` im Browser angesehen werden.
+Anschließend kann die Datei ```index.html``` in ```/path/to/ControlPanel-3-0/doc/html/index.html``` im Browser angesehen werden.
