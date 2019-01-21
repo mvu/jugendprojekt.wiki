@@ -12,7 +12,7 @@
   ```/*!< Kommentar */``` oder ```//!> Kommentar```
 
 ## Doxygen in QtCreator
-QtCreator bietet eine sehr gute Integration von Doxygen: Die Autovervollständigung fügt nach ```/*!``` und RETURN ein Framework ein, in das die Infos nur noch eingetragen werden müssen.
+QtCreator bietet eine sehr gute Integration von Doxygen: Die Autovervollständigung fügt nach ```/*!``` und RETURN ein Framework ein, in das die Infos nur noch eingetragen werden müssen. Genauso werden doxygen Anweisungen mit Syntaxhighlighting und code completion versehen.
 
 ## Verwendung
 Im root Verzeichnis des Projekts (```ControlPanel-3-0/```) ist der Ordner ```doc``` für die Dokumentation angelegt. Hierin befindet sich das ```Doxyfile``` in dem alle Konfigurationen festgelegt werden. Hier sollten keine Änderungen mehr notwendig sein.
