@@ -4,7 +4,7 @@ Um Konsistenz und Lesbarkeit zu fördern, orientieren wir uns am Style Guide fü
 * **Verwende aussagekräftige Bezeichnungen; vermeide Abkürzungen**
 * Dateinamen lowercase mit Unterstrichen zur Trennung von Wörtern ```my_file.h```
 * Variablen lowercase mit Unterstrichen zur Trennung von Wörtern; private Variablen mit Unterstrichen am Ende. ```int my_variable, my_private_variable_```
-* Funktionen in mixed case beginnend mit Großbuchstaben ```int MyFunc(void)```; accessors and mutators wie Variablen.
+* Funktionen in mixed case beginnend mit Kleinbuchstaben ```int myFunc(void)```; accessors and mutators wie Variablen.
 * Klassen in mixed case ```class MyClass```
 * Macros in Großbuchstaben und mit Unterstrichen: ```#define MY_MACRO```
 
