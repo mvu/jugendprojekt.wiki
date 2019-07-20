@@ -14,7 +14,7 @@ Here are the shortcuts to the steps we're gonna take:
 So let's grab some coffee and get to work :)
 
 ## Prepare Pi
-Get the latest operating system for your pi, like for example [raspbian stretch light](https://downloads.raspberrypi.org/raspbian_lite_latest). If you want to have a gui in the end, use an image with a desktop environt like [raspbian](https://downloads.raspberrypi.org/raspbian_latest). Unzip and burn it to the SD card.
+Get the latest operating system for your pi, like for example [raspbian stretch lite](https://downloads.raspberrypi.org/raspbian_lite_latest). If you want to have a gui in the end, use an image with a desktop environt like [raspbian](https://downloads.raspberrypi.org/raspbian_latest). Unzip and burn it to the SD card.
 
 Now we're gonna create a file in the boot partition to enable ssh on the pi. With the sd card still in your pc, run
 ```
